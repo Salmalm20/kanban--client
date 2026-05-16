@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="20"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.kanban.client.controller.DashboardController"
+      style="-fx-padding: 30; -fx-background-color: #f0f2f5;">
+
+    <Label text="Mes Tableaux"
+           style="-fx-font-size: 24px;
+                  -fx-font-weight: bold;"/>
+
+    <TextField promptText="Rechercher un tableau..."
+               prefWidth="400"
+               style="-fx-padding: 8;"/>
+
+    <ScrollPane fitToWidth="true">
+        <VBox fx:id="boardsContainer"
+              spacing="15"
+              style="-fx-padding: 10;"/>
+    </ScrollPane>
+
+</VBox>

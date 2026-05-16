@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox alignment="CENTER" spacing="15"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.kanban.client.controller.RegisterController"
+      style="-fx-padding: 50; -fx-background-color: #f0f2f5;">
+
+    <Label text="Inscription"
+           style="-fx-font-size: 28px; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="fullNameField"
+               promptText="Nom complet"
+               prefWidth="300"/>
+
+    <TextField fx:id="emailField"
+               promptText="Email"
+               prefWidth="300"/>
+
+    <PasswordField fx:id="passwordField"
+                   promptText="Mot de passe"
+                   prefWidth="300"/>
+
+    <Label fx:id="passwordStrengthLabel"/>
+
+    <Label fx:id="errorLabel"
+           style="-fx-text-fill: red;"/>
+
+    <Button text="S'inscrire"
+            onAction="#handleRegister"
+            prefWidth="300"
+            style="-fx-background-color: #2ecc71;
+                   -fx-text-fill: white;
+                   -fx-font-size: 14px;"/>
+
+</VBox>
